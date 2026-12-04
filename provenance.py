@@ -4,7 +4,7 @@
     python provenance.py check rows.csv --as-of 2026-12-01     checks any CSV or JSON rows, writes accepted and rejected files
     python provenance.py hash suppression.txt > optout.sha256  turns your own opt out list into one way SHA-256 hashes
 
-Each check maps to a due diligence question a data buyer asks (FISD alternative data DDQ, section 4 and 5):
+Each check maps to a question in a FISD style alternative data due diligence questionnaire (provenance and personal data):
   source   every row names an http(s) page it was read from
   time     every row carries a read time (or the delivery states one), not in the future, not older than --max-age-days
   license  the row or the delivery names its license

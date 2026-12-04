@@ -705,10 +705,5 @@
    "source_url": "https://stripe.com/en-ch/legal/service-providers",
    "last_verified_utc": "2026-12-03T08:34:16Z"
   }
- ],
- "billing": {
-  "charged_cents": 5,
-  "price_usd": "0.05",
-  "balance_cents": null
- }
+ ]
 }
